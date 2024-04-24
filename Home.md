@@ -1,1 +1,2 @@
-Welcome to the nextjs-gourmet-search wiki!
+### My rule
+- コメントやコミットメッセージなど基本的に全て英語で記載すること
